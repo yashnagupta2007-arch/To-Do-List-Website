@@ -53,7 +53,7 @@ cd Backend
 
 npm install
 
-npm run dev
+node server.cjs
 
 Expected Output: Backend running on http://localhost:5000
 
